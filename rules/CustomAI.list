@@ -1,0 +1,5 @@
+# 内容：自维护 AI 补充（不在 update_rules.sh 同步列表里，Action 不会覆盖）
+# 上游 Claude.list / OpenAi.list 缺的
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,chat.com

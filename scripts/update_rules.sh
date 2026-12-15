@@ -36,5 +36,10 @@ declare -A RULES=(
 for file in "${!RULES[@]}"; do
   url="${RULES[$file]}"
   echo "Downloading $file"
-  curl -L "$url" -o "$RULE_DIR/$file"
+  curl -fsSL "$url" -o "$RULE_DIR/$file"
+done
+
+# 上游 AI 规则里的 Google 条目会把 Google 拆到两个出口（触发风控），统一交给 Google.list（🔍 谷歌服务）
+for file in OpenAi.list ai.list Copilot.list GithubCopilot.list Claude.list; do
+  sed -i '/goog/Id' "$RULE_DIR/$file"
 done

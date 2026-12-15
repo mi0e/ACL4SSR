@@ -1,0 +1,8 @@
+# 内容：谷歌服务全家，含 Gemini / 反重力 / AI Studio（自维护，Action 不会覆盖）
+# 整个 Google 会话必须走同一出口，否则出口 IP 不一致会触发风控
+# 放在 YouTube / GoogleCN / GoogleFCM 之后：油管、直连、推送规则先匹配，不受影响
+DOMAIN-KEYWORD,google
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,deepmind.com
